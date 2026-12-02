@@ -16,13 +16,12 @@ N 210 -140 210 -100 {lab=q1g}
 N 210 0 210 40 {lab=sd}
 N 440 -230 440 -150 {lab=q1g}
 N 0 -0 0 20 {lab=mg}
-N 0 80 -0 120 {lab=0}
-N 210 100 210 120 {lab=0}
-N 0 50 10 50 {lab=0}
-N 10 50 10 100 {lab=0}
-N 0 100 10 100 {lab=0}
-N 210 -30 300 -30 {lab=0}
-N 300 -30 300 -20 {lab=0}
+N 0 80 -0 120 {lab=vss}
+N 210 100 210 120 {lab=vss}
+N 0 50 10 50 {lab=vss}
+N 10 50 10 100 {lab=vss}
+N 0 100 10 100 {lab=vss}
+N 210 -30 300 -30 {lab=vss}
 N -200 -30 -150 -30 {lab=comb}
 N 210 -310 210 -200 {lab=VDD}
 N 440 -310 440 -290 {lab=VDD}
@@ -35,12 +34,15 @@ N 370 -260 400 -260 {lab=offn}
 N -200 -360 -180 -360 {lab=VDD}
 N -180 -370 -180 -360 {lab=VDD}
 N -200 -300 -180 -300 {lab=VSS}
-N -180 -300 -180 -290 {lab=VSS}
 N 30 -360 50 -360 {lab=comb}
 N -80 -360 -60 -360 {lab=nb}
 N -80 -300 -60 -300 {lab=q1g}
 N 40 -300 50 -300 {lab=offn}
 N 30 -300 40 -300 {lab=offn}
+N -180 -300 -170 -300 {lab=VSS}
+N -10 120 0 120 {lab=vss}
+N 200 120 210 120 {lab=vss}
+N 300 -30 310 -30 {lab=vss}
 C {nmos4_n_cp8d.sym} -20 50 0 0 {name=MLB
 W=20u
 L=4u
@@ -85,7 +87,7 @@ spiceprefix=M
 }
 C {res2_rpp_cp8d.sym} -120 -30 3 0 {name=XRSH
 W=2u
-L=4286u
+L=6000u
 model=RPP
 mult=1
 spiceprefix=X
@@ -104,9 +106,6 @@ model=RPP
 mult=1
 spiceprefix=X
 }
-C {gnd.sym} 0 120 0 0 {name=l1 lab=0}
-C {gnd.sym} 210 120 0 0 {name=l2 lab=0}
-C {gnd.sym} 300 -20 0 0 {name=l3 lab=0}
 C {vdd.sym} 210 -310 0 0 {name=l4 lab=VDD}
 C {vdd.sym} 440 -310 0 0 {name=l5 lab=VDD}
 C {lab_wire.sym} -200 -30 0 0 {name=p1 sig_type=std_logic lab=comb}
@@ -122,9 +121,12 @@ C {iopin.sym} -80 -360 0 1 {name=p9 lab=nb}
 C {iopin.sym} 30 -360 0 1 {name=p10 lab=comb}
 C {iopin.sym} -80 -300 0 1 {name=p11 lab=q1g}
 C {vdd.sym} -180 -370 0 0 {name=l6 lab=VDD}
-C {gnd.sym} -180 -290 0 0 {name=l7 lab=0}
 C {lab_wire.sym} 50 -360 0 1 {name=p12 sig_type=std_logic lab=comb}
 C {lab_wire.sym} -60 -360 0 1 {name=p13 sig_type=std_logic lab=nb}
 C {lab_wire.sym} -60 -300 0 1 {name=p14 sig_type=std_logic lab=q1g}
 C {iopin.sym} 30 -300 0 1 {name=p15 lab=offn}
 C {lab_wire.sym} 50 -300 0 1 {name=p16 sig_type=std_logic lab=offn}
+C {lab_wire.sym} -170 -300 0 1 {name=p17 sig_type=std_logic lab=vss}
+C {lab_wire.sym} -10 120 0 0 {name=p18 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 200 120 0 0 {name=p19 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 310 -30 0 1 {name=p20 sig_type=std_logic lab=vss}

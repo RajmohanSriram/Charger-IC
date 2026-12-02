@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "charger_fsm",
+  "DESIGN_TOP_CELL_NAME": "charger_fsm",
+  "DIE_AREA": "0 0 850 850",
+  "CORE_AREA": "100 100 750 750",
+  "CLOCK_PERIOD": 1000,
+  "CLOCK_PORT": "clk",
+  "CLOCK_NET": "ref::$CLOCK_PORT",
+  "RUN_CTS": true,
+  "PL_TARGET_DENSITY": 0.50,
+  "FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+  "FP_PDN_SKIPTRIM": true
+}

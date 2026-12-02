@@ -1,0 +1,12 @@
+t_en                =  5.000035e-03
+i_trk               =  5.062476e-02 from=  8.600000e-03 to=  9.400650e-03
+ meas tran t_cc when v(xchip.sel_trk)=2.5 fall=1 failed!
+i_cc                =  5.108835e-01 from=  1.400000e-02 to=  1.600001e-02
+t_cv                =  2.033903e-02
+vfloat              =  4.203788e+00 from=  2.300000e-02 to=  2.400001e-02
+t_c10               =  2.379002e-02
+t_done              =  3.300003e-02
+t_off               =  3.300004e-02
+t_rech              =  3.700004e-02
+i_rech              =  5.108816e-01 from=  4.000000e-02 to=  4.200000e-02
+stdby_end           =  5.000000e+00

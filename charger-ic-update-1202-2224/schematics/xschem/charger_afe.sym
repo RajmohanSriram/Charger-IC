@@ -1,0 +1,77 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+spectre_format="@name ( @pinlist ) @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+L 7 -20 30 0 30 {}
+L 7 -20 60 0 60 {}
+L 7 -20 90 0 90 {}
+L 7 -20 120 0 120 {}
+L 7 -20 180 0 180 {}
+L 7 -20 150 0 150 {}
+L 7 -20 320 0 320 {}
+L 7 -20 360 0 360 {}
+L 7 260 30 280 30 {}
+L 7 260 60 280 60 {}
+L 7 260 90 280 90 {}
+L 7 260 120 280 120 {}
+L 7 260 150 280 150 {}
+L 7 260 180 280 180 {}
+L 7 260 210 280 210 {}
+L 7 260 240 280 240 {}
+L 7 260 270 280 270 {}
+L 7 260 330 280 330 {}
+L 7 260 300 280 300 {}
+L 7 130 -20 130 0 {}
+L 7 120 420 120 440 {}
+B 5 -22.5 27.5 -17.5 32.5 {name=csn dir=inout}
+B 5 -22.5 57.5 -17.5 62.5 {name=csp dir=inout}
+B 5 -22.5 87.5 -17.5 92.5 {name=fb dir=inout}
+B 5 -22.5 117.5 -17.5 122.5 {name=temp dir=inout}
+B 5 -22.5 177.5 -17.5 182.5 {name=q1g dir=inout}
+B 5 -22.5 147.5 -17.5 152.5 {name=q2g dir=inout}
+B 5 -22.5 317.5 -17.5 322.5 {name=vref dir=inout}
+B 5 -22.5 357.5 -17.5 362.5 {name=ycc dir=inout}
+B 5 277.5 27.5 282.5 32.5 {name=uvlo_ok dir=inout}
+B 5 277.5 57.5 282.5 62.5 {name=vin_gt_bat dir=inout}
+B 5 277.5 87.5 282.5 92.5 {name=cmp_trk dir=inout}
+B 5 277.5 117.5 282.5 122.5 {name=cmp_rech dir=inout}
+B 5 277.5 147.5 282.5 152.5 {name=cmp_c10 dir=inout}
+B 5 277.5 177.5 282.5 182.5 {name=temp_hot dir=inout}
+B 5 277.5 207.5 282.5 212.5 {name=temp_cold dir=inout}
+B 5 277.5 237.5 282.5 242.5 {name=en dir=inout}
+B 5 277.5 267.5 282.5 272.5 {name=offn dir=inout}
+B 5 277.5 327.5 282.5 332.5 {name=sel_trk dir=inout}
+B 5 277.5 297.5 282.5 302.5 {name=q2on dir=inout}
+B 5 127.5 -22.5 132.5 -17.5 {name=VDD dir=inout}
+B 5 117.5 437.5 122.5 442.5 {name=VSS dir=inout}
+P 4 5 260 0 0 0 0 420 260 420 260 0 {}
+T {@symname} 82.5 204 0 0 0.3 0.3 {}
+T {@name} 265 -12 0 0 0.2 0.2 {}
+T {csn} 5 26 0 0 0.2 0.2 {}
+T {csp} 5 56 0 0 0.2 0.2 {}
+T {fb} 5 86 0 0 0.2 0.2 {}
+T {temp} 35 116 0 1 0.2 0.2 {}
+T {q1g} 5 184 2 1 0.2 0.2 {}
+T {q2g} 5 154 2 1 0.2 0.2 {}
+T {vref} 5 316 0 0 0.2 0.2 {}
+T {ycc} 5 356 0 0 0.2 0.2 {}
+T {uvlo_ok} 255 26 0 1 0.2 0.2 {}
+T {vin_gt_bat} 255 56 0 1 0.2 0.2 {}
+T {cmp_trk} 255 86 0 1 0.2 0.2 {}
+T {cmp_rech} 255 116 0 1 0.2 0.2 {}
+T {cmp_c10} 255 146 0 1 0.2 0.2 {}
+T {temp_hot} 255 176 0 1 0.2 0.2 {}
+T {temp_cold} 255 206 0 1 0.2 0.2 {}
+T {en} 255 236 0 1 0.2 0.2 {}
+T {offn} 255 266 0 1 0.2 0.2 {}
+T {sel_trk} 255 326 0 1 0.2 0.2 {}
+T {q2on} 255 296 0 1 0.2 0.2 {}
+T {VDD} 126 5 3 1 0.2 0.2 {}
+T {VSS} 124 415 1 1 0.2 0.2 {}

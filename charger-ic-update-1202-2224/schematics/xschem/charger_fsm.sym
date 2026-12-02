@@ -1,0 +1,61 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @@GROUND @@VDD @@BAT_LOW_A @@BAT_RECH_A @@CE_A @@CHG_EN @@CHRG_N @@CLK @@I_LT_C10_A @@RST_N @@SEL_TRK @@STDBY_N @@TEMP_COLD_A @@TEMP_HOT_A @@UVLO_OK_A @@VIN_GT_BAT_A @symname"
+template="name=XFSM"
+spice_sym_def=".include /home/echiphub/chip/digital/charger_fsm_view.spice"}
+V {}
+S {}
+F {}
+E {}
+L 4 -20 240 0 240 {}
+L 4 -20 270 0 270 {}
+L 4 260 120 280 120 {}
+L 4 260 150 280 150 {}
+L 7 260 90 280 90 {}
+L 7 -20 210 0 210 {}
+L 7 260 60 280 60 {}
+L 7 -20 90 0 90 {}
+L 7 260 30 280 30 {}
+L 7 -20 120 0 120 {}
+L 7 -20 150 0 150 {}
+L 7 -20 30 0 30 {}
+L 7 -20 60 0 60 {}
+L 7 130 -20 130 0 {}
+L 7 130 320 130 340 {}
+L 7 -20 180 0 180 {}
+B 5 -22.5 237.5 -17.5 242.5 {name=CHG_EN dir=out}
+B 5 277.5 87.5 282.5 92.5 {name=CLK dir=inout}
+B 5 -22.5 207.5 -17.5 212.5 {name=TEMP_COLD_A dir=inout}
+B 5 277.5 57.5 282.5 62.5 {name=RST_N dir=inout}
+B 5 -22.5 267.5 -17.5 272.5 {name=SEL_TRK dir=out}
+B 5 -22.5 87.5 -17.5 92.5 {name=BAT_LOW_A dir=inout}
+B 5 277.5 117.5 282.5 122.5 {name=CHRG_N dir=out}
+B 5 277.5 27.5 282.5 32.5 {name=CE_A dir=inout}
+B 5 -22.5 117.5 -17.5 122.5 {name=BAT_RECH_A dir=inout}
+B 5 -22.5 147.5 -17.5 152.5 {name=I_LT_C10_A dir=inout}
+B 5 -22.5 27.5 -17.5 32.5 {name=UVLO_OK_A dir=inout}
+B 5 277.5 147.5 282.5 152.5 {name=STDBY_N dir=out}
+B 5 -22.5 57.5 -17.5 62.5 {name=VIN_GT_BAT_A dir=inout}
+B 5 127.5 -22.5 132.5 -17.5 {name=VDD dir=inout}
+B 5 127.5 337.5 132.5 342.5 {name=GROUND dir=inout}
+B 5 -22.5 177.5 -17.5 182.5 {name=TEMP_HOT_A dir=inout}
+P 4 5 260 0 0 0 0 320 260 320 260 0 {}
+T {@symname} 92.5 154 0 0 0.3 0.3 {}
+T {@name} 265 -12 0 0 0.2 0.2 {}
+T {CHG_EN} 5 236 0 0 0.2 0.2 {}
+T {CLK} 255 86 0 1 0.2 0.2 {}
+T {TEMP_COLD_A} 5 206 0 0 0.2 0.2 {}
+T {RST_N} 255 56 0 1 0.2 0.2 {}
+T {SEL_TRK} 5 266 0 0 0.2 0.2 {}
+T {BAT_LOW_A} 5 86 0 0 0.2 0.2 {}
+T {CHRG_N} 255 116 0 1 0.2 0.2 {}
+T {CE_A} 255 26 0 1 0.2 0.2 {}
+T {BAT_RECH_A} 5 116 0 0 0.2 0.2 {}
+T {I_LT_C10_A} 5 146 0 0 0.2 0.2 {}
+T {UVLO_OK_A} 5 26 0 0 0.2 0.2 {}
+T {STDBY_N} 255 146 0 1 0.2 0.2 {}
+T {VIN_GT_BAT_A} 5 56 0 0 0.2 0.2 {}
+T {VDD} 134 5 1 0 0.2 0.2 {}
+T {GROUND} 134 315 1 1 0.2 0.2 {}
+T {TEMP_HOT_A} 5 176 0 0 0.2 0.2 {}

@@ -33,22 +33,22 @@ N 550 110 560 110 {lab=VDD}
 N 780 190 790 190 {lab=VDD}
 N 790 140 790 190 {lab=VDD}
 N 780 140 790 140 {lab=VDD}
-N 110 450 110 480 {lab=0}
-N 100 420 110 420 {lab=0}
-N 100 420 100 460 {lab=0}
-N 100 460 110 460 {lab=0}
-N 290 450 290 480 {lab=0}
-N 290 420 300 420 {lab=0}
-N 300 420 300 460 {lab=0}
-N 290 460 300 460 {lab=0}
-N 550 450 550 480 {lab=0}
-N 550 420 560 420 {lab=0}
-N 560 420 560 470 {lab=0}
-N 550 470 560 470 {lab=0}
-N 780 380 780 410 {lab=0}
-N 780 350 790 350 {lab=0}
-N 790 350 790 390 {lab=0}
-N 780 390 790 390 {lab=0}
+N 110 450 110 480 {lab=vss}
+N 100 420 110 420 {lab=vss}
+N 100 420 100 460 {lab=vss}
+N 100 460 110 460 {lab=vss}
+N 290 450 290 480 {lab=vss}
+N 290 420 300 420 {lab=vss}
+N 300 420 300 460 {lab=vss}
+N 290 460 300 460 {lab=vss}
+N 550 450 550 480 {lab=vss}
+N 550 420 560 420 {lab=vss}
+N 560 420 560 470 {lab=vss}
+N 550 470 560 470 {lab=vss}
+N 780 380 780 410 {lab=vss}
+N 780 350 790 350 {lab=vss}
+N 790 350 790 390 {lab=vss}
+N 780 390 790 390 {lab=vss}
 N 110 240 290 240 {lab=VDD}
 N 200 210 200 240 {lab=VDD}
 N 20 240 70 240 {lab=inp}
@@ -61,12 +61,20 @@ N 480 160 510 160 {lab=pb}
 N 70 -70 90 -70 {lab=VDD}
 N 90 -80 90 -70 {lab=VDD}
 N 180 -70 200 -70 {lab=VSS}
-N 200 -70 200 -60 {lab=VSS}
 N 300 -70 320 -70 {lab=inp}
 N 410 -70 430 -70 {lab=inn}
 N 540 -70 560 -70 {lab=o2}
 N 650 -70 670 -70 {lab=out}
-N 760 -70 780 -70 {lab=inp}
+N 760 -70 780 -70 {lab=pb}
+N 100 490 110 490 {lab=vss}
+N 110 480 110 490 {lab=vss}
+N 280 490 290 490 {lab=vss}
+N 290 480 290 490 {lab=vss}
+N 540 490 550 490 {lab=vss}
+N 550 480 550 490 {lab=vss}
+N 770 420 780 420 {lab=vss}
+N 780 410 780 420 {lab=vss}
+N 200 -70 210 -70 {lab=VSS}
 C {pmos4_p_cp8d.sym} 180 100 0 0 {name=MT
 W=40u
 L=4u
@@ -196,10 +204,6 @@ spiceprefix=M
 C {vdd.sym} 200 30 0 0 {name=l1 lab=VDD}
 C {vdd.sym} 550 90 0 0 {name=l2 lab=VDD}
 C {vdd.sym} 780 100 0 0 {name=l3 lab=VDD}
-C {gnd.sym} 110 480 0 0 {name=l4 lab=0}
-C {gnd.sym} 290 480 0 0 {name=l5 lab=0}
-C {gnd.sym} 550 480 0 0 {name=l6 lab=0}
-C {gnd.sym} 780 410 0 0 {name=l7 lab=0}
 C {vdd.sym} 200 210 0 0 {name=l8 lab=VDD}
 C {lab_wire.sym} 20 240 0 0 {name=p1 sig_type=std_logic lab=inp}
 C {lab_wire.sym} 380 240 0 1 {name=p2 sig_type=std_logic lab=inn}
@@ -213,7 +217,6 @@ C {iopin.sym} 70 -70 0 1 {name=p9 lab=VDD}
 C {iopin.sym} 180 -70 0 1 {name=p10 lab=VSS}
 C {iopin.sym} 300 -70 0 1 {name=p11 lab=inp}
 C {vdd.sym} 90 -80 0 0 {name=l9 lab=VDD}
-C {gnd.sym} 200 -60 0 0 {name=l10 lab=0}
 C {lab_wire.sym} 320 -70 0 1 {name=p12 sig_type=std_logic lab=inp}
 C {iopin.sym} 410 -70 0 1 {name=p13 lab=inn}
 C {lab_wire.sym} 430 -70 0 1 {name=p14 sig_type=std_logic lab=inn}
@@ -223,3 +226,8 @@ C {iopin.sym} 650 -70 0 1 {name=p17 lab=out}
 C {lab_wire.sym} 670 -70 0 1 {name=p18 sig_type=std_logic lab=out}
 C {iopin.sym} 760 -70 0 1 {name=p19 lab=pb}
 C {lab_wire.sym} 780 -70 0 1 {name=p20 sig_type=std_logic lab=pb}
+C {lab_wire.sym} 100 490 0 0 {name=p21 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 280 490 0 0 {name=p22 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 540 490 0 0 {name=p23 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 770 420 0 0 {name=p24 sig_type=std_logic lab=vss}
+C {lab_wire.sym} 210 -70 0 1 {name=p25 sig_type=std_logic lab=vss}
