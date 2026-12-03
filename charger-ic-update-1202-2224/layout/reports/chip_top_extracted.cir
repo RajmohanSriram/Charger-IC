@@ -1,0 +1,1268 @@
+* Extracted by KLayout with SCL C1D LVS runset on : 03/12/2026 15:35
+
+* cell chip_top
+* pin VSS
+* pin $1.PAD1
+* pin $1.PAD4
+* pin $1.PAD5
+* pin $1.PAD6
+* pin $1.PAD9
+* pin $1.PAD10
+* pin $1.PAD11
+* pin $1.PAD12
+* pin $1.PAD13
+* pin $1.PAD14
+* pin $1.PAD15
+* pin $1.PAD16
+* pin $1.PAD17
+* pin $1.PAD18
+* pin $1.PAD19
+* pin $1.PAD20
+* pin $1.PAD21
+* pin $1.PAD22
+* pin $1.PAD23
+* pin $1.PAD24
+* pin $1.PAD10_OUT
+* pin $1.PAD18_OUT
+* pin $1.PAD20_OUT
+* pin $1.PAD22_OUT
+* pin $1.PAD24_OUT
+.SUBCKT chip_top VSS \$1.PAD1 \$1.PAD4 \$1.PAD5 \$1.PAD6 \$1.PAD9 \$1.PAD10
++ \$1.PAD11 \$1.PAD12 \$1.PAD13 \$1.PAD14 \$1.PAD15 \$1.PAD16 \$1.PAD17
++ \$1.PAD18 \$1.PAD19 \$1.PAD20 \$1.PAD21 \$1.PAD22 \$1.PAD23 \$1.PAD24
++ \$1.PAD10_OUT \$1.PAD18_OUT \$1.PAD20_OUT \$1.PAD22_OUT \$1.PAD24_OUT
+* cell instance $2 r0 *1 320,1548.5
+X$2 \$11 \$1 \$12 \$39 \$6 VSS ota_ea_cc
+* cell instance $3 r0 *1 322,2172
+X$3 \$106 \$55 \$97 \$1 \$6 \$18 VSS combiner
+* cell instance $4 r0 *1 1835,904
+X$4 \$2 \$6 \$26 VSS bandgap
+* cell instance $5 r0 *1 1518.5,1527.5
+X$5 \$23 \$6 \$18 \$40 \$2 VSS opamp2
+* cell instance $6 r0 *1 2268,1701.5
+X$6 \$38 \$84 \$6 \$18 \$41 \$2 VSS cmp_p
+* cell instance $8 r0 *1 1266.5,908.5
+X$8 \$6 \$5 \$25 \$28 \$18 \$11 VSS ntc_win
+* cell instance $9 r0 *1 2634.5,521.5
+X$9 \$12 \$15 \$6 \$23 \$37 VSS tg_mux
+* cell instance $10 r0 *1 2157,725
+X$10 \$39 \$6 \$18 \$19 \$35 VSS opamp2
+* cell instance $11 r0 *1 2175.5,1525
+X$11 \$18 \$11 \$6 \$26 VSS bias_gen
+* cell instance $12 r0 *1 321.5,1894
+X$12 \$6 \$8 \$11 \$55 \$106 VSS gate_drv
+* cell instance $13 r0 *1 613,1854.5
+X$13 \$11 \$97 \$7 \$23 \$6 VSS ota_ea_cv
+* cell instance $14 r0 *1 1830,1784
+X$14 \$17 \$84 \$28 \$25 \$95 \$55 \$15 \$96 \$69 \$6 \$94 \$81 \$107 \$83
++ \$113 VSS charger_fsm
+* cell instance $15 r0 *1 1845,1527.5
+X$15 \$42 \$6 \$18 \$42 \$36 VSS opamp2
+* cell instance $16 r0 *1 1813.5,1711.5
+X$16 \$54 \$11 \$7 \$6 \$81 VSS cmp_n
+* cell instance $17 r0 *1 1966,1711.5
+X$17 \$37 \$11 \$39 \$6 \$83 VSS cmp_n
+* cell instance $18 r0 *1 2118.5,1711.5
+X$18 \$53 \$11 \$7 \$6 \$94 VSS cmp_n
+* cell instance $19 r0 *1 2485.5,531.5
+X$19 \$21 \$11 \$7 \$6 \$17 VSS cmp_n
+* cell instance $20 r0 *1 2636,1277.5
+X$20 \$55 \$13 VSS q2_drv
+* cell instance $37 r90 *1 304.9,350.95
+X$37 \$6 \$1.PAD24 \$1.PAD24_OUT VSS SPAD00
+* cell instance $38 r90 *1 304.9,700.95
+X$38 \$6 \$1.PAD23 VSS ASPAD00
+* cell instance $39 r90 *1 304.9,1050
+X$39 \$6 VSS PVDD01
+* cell instance $40 m135 *1 304.9,1901.2
+X$40 VSS PVSS01
+* cell instance $41 r270 *1 2695.1,2305.8
+X$41 \$6 \$1.PAD11 \$95 VSS OTPD02
+* cell instance $42 r0 *1 1750.95,2695.1
+X$42 \$6 \$1.PAD15 \$69 VSS IPPD00
+* cell instance $43 r0 *1 2450.95,2695.1
+X$43 \$6 \$1.PAD13 \$113 VSS IPPD00
+* cell instance $44 r0 *1 2100.95,2695.1
+X$44 \$6 \$1.PAD14 \$107 VSS IPPD00
+* cell instance $45 r270 *1 2695.1,2655.8
+X$45 \$6 \$1.PAD12 \$96 VSS OTPD02
+* cell instance $46 r0 *1 1400.95,2695.1
+X$46 \$6 \$1.PAD16 \$83 VSS OTPD02
+* cell instance $47 r0 *1 1050.95,2695.1
+X$47 \$6 \$1.PAD17 \$55 VSS OTPD02
+* cell instance $48 m45 *1 2695.1,1050
+X$48 VSS PVSS01
+* cell instance $49 r270 *1 2695.1,1901.2
+X$49 \$6 VSS PVDD01
+* cell instance $50 m135 *1 304.9,2305.8
+X$50 \$6 \$1.PAD21 VSS ASPAD00
+* cell instance $51 m45 *1 2695.1,700.95
+X$51 \$6 \$1.PAD9 VSS ASPAD00
+* cell instance $52 m45 *1 2695.1,350.95
+X$52 \$6 \$13 VSS ASPAD00
+* cell instance $53 m0 *1 2450.95,304.9
+X$53 \$6 \$2 VSS ASPAD00
+* cell instance $54 m0 *1 1050.95,304.9
+X$54 \$6 \$1 VSS ASPAD00
+* cell instance $55 m0 *1 700.95,304.9
+X$55 \$6 \$8 VSS ASPAD00
+* cell instance $56 r0 *1 350.95,2695.1
+X$56 \$6 \$1.PAD19 VSS ASPAD00
+* cell instance $57 m135 *1 304.9,2655.8
+X$57 \$6 \$1.PAD20 \$1.PAD20_OUT VSS SPAD00
+* cell instance $58 m45 *1 2695.1,1400.95
+X$58 \$6 \$1.PAD10 \$1.PAD10_OUT VSS SPAD00
+* cell instance $59 m0 *1 2100.95,304.9
+X$59 \$6 \$1.PAD6 \$7 VSS SPAD00
+* cell instance $60 m0 *1 1750.95,304.9
+X$60 \$6 \$1.PAD5 \$5 VSS SPAD00
+* cell instance $61 m0 *1 1400.95,304.9
+X$61 \$6 \$1.PAD4 \$4 VSS SPAD00
+* cell instance $62 m0 *1 350.95,304.9
+X$62 \$6 \$1.PAD1 \$3 VSS SPAD00
+* cell instance $63 r90 *1 304.9,1400.95
+X$63 \$6 \$1.PAD22 \$1.PAD22_OUT VSS SPAD00
+* cell instance $64 r0 *1 700.95,2695.1
+X$64 \$6 \$1.PAD18 \$1.PAD18_OUT VSS SPAD00
+* device instance $1 r0 *1 1086.5,1013.907 RNW
+R$1 VSS \$21 290400.5 RNW
+* device instance $14 r0 *1 638.5,1030.327 RNW
+R$14 \$21 \$6 209599.5 RNW
+* device instance $25 r0 *1 329.5,1162.8 N
+M$25 \$48 \$38 VSS VSS N L=0.8U W=2.5U AS=8.01P AD=8.01P PS=11.4U PD=11.4U
+* device instance $26 r0 *1 1123.5,1101.6 RNW
+R$26 \$48 VSS 9600 RNW
+* device instance $28 r0 *1 431.5,1049.35 RNW
+R$28 \$48 \$41 122000 RNW
+* device instance $47 r0 *1 845.5,1018.985 RNW
+R$47 \$6 \$41 277199 RNW
+* device instance $49 r0 *1 438.6,500.4 RPP
+R$49 VSS \$40 49489.02 RPP
+* device instance $80 r0 *1 542.6,530.482 RPP
+R$80 \$36 \$40 11311.65 RPP
+* device instance $95 r0 *1 1154.4,853.082 RPP
+R$95 \$36 \$37 4367.79 RPP
+* device instance $109 r0 *1 483,539.015 RPP
+R$109 \$53 \$37 5152 RPP
+* device instance $115 r0 *1 1065.6,827.392 RPP
+R$115 \$54 \$53 27706.49 RPP
+* device instance $137 r0 *1 1110,856.04 RPP
+R$137 \$54 \$23 3220 RPP
+* device instance $194 r0 *1 982.3,727.615 RPP
+R$194 \$35 \$42 99960 RPP
+* device instance $244 r0 *1 695.9,727.615 RPP
+R$244 \$19 \$39 99960 RPP
+* device instance $245 r0 *1 409.5,825.79 RPP
+R$245 \$35 \$3 9996 RPP
+* device instance $261 r0 *1 1223.5,1085.375 RPP
+R$261 \$4 \$19 9996 RPP
+.ENDS chip_top
+
+* cell combiner
+* pin comb
+* pin en
+* pin y2
+* pin y1
+* pin VDD
+* pin pb
+* pin VSS
+.SUBCKT combiner comb en y2 y1 VDD pb VSS
+* device instance $1 r0 *1 21.6,-197.62 N
+M$1 comb \$7 VSS VSS N L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $2 r0 *1 95.3,-76.4 P
+M$2 VSS \$8 y2 y2 P L=2U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $3 r0 *1 86.4,-149.493 N
+M$3 VSS \$8 VSS VSS N L=160U W=159.985U AS=285.6875P AD=285.6875P PS=207.84U
++ PD=207.84U
+* device instance $10 r0 *1 6.8,-197.62 N
+M$10 \$8 \$7 VSS VSS N L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $11 r0 *1 36.6,-196.92 N
+M$11 \$7 en VSS VSS N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $12 r0 *1 159.9,-9.4 P
+M$12 \$7 en VDD VDD P L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $13 r0 *1 96.9,-12.4 P
+M$13 \$8 pb VDD VDD P L=100U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $14 r0 *1 10.7,-22.4 P
+M$14 comb pb VDD VDD P L=4U W=120U AS=231P AD=231P PS=165.4U PD=165.4U
+* device instance $18 r0 *1 73.7,-76.4 P
+M$18 VSS \$8 y1 y1 P L=2U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $19 r0 *1 41.7,-87.733 P
+M$19 VSS y2 comb comb P L=2U W=79.995U AS=162.6565P AD=162.6565P PS=118.86U
++ PD=118.86U
+* device instance $22 r0 *1 9.7,-87.733 P
+M$22 VSS y1 comb comb P L=2U W=79.995U AS=162.6565P AD=162.6565P PS=118.86U
++ PD=118.86U
+.ENDS combiner
+
+* cell ota_ea_cv
+* pin nb
+* pin y
+* pin inn
+* pin inp
+* pin VDD
+* pin VSS
+.SUBCKT ota_ea_cv nb y inn inp VDD VSS
+* device instance $1 r0 *1 10.4,-147.11 N
+M$1 \$14 \$14 VSS VSS N L=8U W=199.99U AS=357.125P AD=357.125P PS=253.56U
++ PD=253.56U
+* device instance $8 r0 *1 186,-137.825 N
+M$8 y \$14 VSS VSS N L=8U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $9 r0 *1 88.7,-84.398 P
+M$9 VSS y VSS VSS P L=160U W=159.985U AS=285.6875P AD=285.6875P PS=207.84U
++ PD=207.84U
+* device instance $16 r0 *1 166,-137.825 N
+M$16 \$1 nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $17 r0 *1 148,-137.825 N
+M$17 \$2 nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $18 r0 *1 7,-212.295 RNW
+R$18 \$1 \$2 3000 RNW
+* device instance $19 r0 *1 220.1,-17.4 P
+M$19 \$14 \$17 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $20 r0 *1 199.5,-17.4 P
+M$20 y \$19 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $21 r0 *1 122.8,-142.825 N
+M$21 \$17 inn \$1 VSS N L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $23 r0 *1 178.9,-17.4 P
+M$23 \$17 \$17 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $24 r0 *1 97.6,-142.825 N
+M$24 \$19 inp \$2 VSS N L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $26 r0 *1 12.7,-21.685 P
+M$26 \$19 \$19 VDD VDD P L=8U W=399.98U AS=677.109P AD=677.109P PS=475.95U
++ PD=475.95U
+.ENDS ota_ea_cv
+
+* cell gate_drv
+* pin VDD
+* pin q1g
+* pin nb
+* pin offn
+* pin comb
+* pin VSS
+.SUBCKT gate_drv VDD q1g nb offn comb VSS
+* device instance $1 r0 *1 31,-140.525 RPP
+R$1 \$3 VSS 1648.5 RPP
+* device instance $13 r0 *1 87.8,-147.068 RPP
+R$13 q1g VDD 3297.105 RPP
+* device instance $55 r0 *1 247.1,-195.9 RPP
+R$55 comb \$4 84000 RPP
+* device instance $56 r0 *1 9.1,-19.9 P
+M$56 q1g offn VDD VDD P L=0.8U W=100U AS=192.5P AD=192.5P PS=140.4U PD=140.4U
+* device instance $60 r0 *1 6.9,-79.4 N
+M$60 q1g \$4 \$3 VSS N L=1U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $62 r0 *1 27.6,-79.4 N
+M$62 \$4 nb VSS VSS N L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+.ENDS gate_drv
+
+* cell q2_drv
+* pin on
+* pin q2g
+* pin VSS
+.SUBCKT q2_drv on q2g VSS
+* device instance $1 r0 *1 6.8,-17.4 N
+M$1 q2g on VSS VSS N L=0.8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+.ENDS q2_drv
+
+* cell bias_gen
+* pin pb
+* pin nb
+* pin VDD
+* pin ib_bg
+* pin VSS
+.SUBCKT bias_gen pb nb VDD ib_bg VSS
+* device instance $1 r0 *1 48.7,-17.4 P
+M$1 VDD pb VDD VDD P L=80U W=80U AS=154P AD=154P PS=115.4U PD=115.4U
+* device instance $5 r0 *1 46.4,-114 N
+M$5 VSS nb VSS VSS N L=80U W=80U AS=154P AD=154P PS=115.4U PD=115.4U
+* device instance $9 r0 *1 58.9,-65.7 P
+M$9 \$15 VSS VDD VDD P L=100U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $10 r0 *1 7.6,-160 N
+M$10 pb \$15 VSS VSS N L=2U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $11 r0 *1 412.2,-106 N
+M$11 \$15 nb VSS VSS N L=2U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $12 r0 *1 395.2,-109 N
+M$12 ib_bg nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $13 r0 *1 81.9,-235.983 RPP
+R$13 \$2 VSS 26600.42 RPP
+* device instance $35 r0 *1 377.2,-109 N
+M$35 nb nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $36 r0 *1 352,-114 N
+M$36 pb nb \$2 VSS N L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $38 r0 *1 369.5,-17.4 P
+M$38 nb pb VDD VDD P L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $39 r0 *1 352.9,-17.4 P
+M$39 pb pb VDD VDD P L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+.ENDS bias_gen
+
+* cell ota_ea_cc
+* pin nb
+* pin y
+* pin inp
+* pin inn
+* pin VDD
+* pin VSS
+.SUBCKT ota_ea_cc nb y inp inn VDD VSS
+* device instance $1 r0 *1 10.4,-148.17 N
+M$1 \$12 \$12 VSS VSS N L=8U W=399.98U AS=677.109P AD=677.109P PS=475.95U
++ PD=475.95U
+* device instance $15 r0 *1 264.4,-138.885 N
+M$15 y \$12 VSS VSS N L=8U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $16 r0 *1 88.7,-85.458 P
+M$16 VSS y VSS VSS P L=160U W=159.985U AS=285.6875P AD=285.6875P PS=207.84U
++ PD=207.84U
+* device instance $23 r0 *1 244.4,-138.885 N
+M$23 \$2 nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $24 r0 *1 226.4,-138.885 N
+M$24 \$1 nb VSS VSS N L=4U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $25 r0 *1 92,-248.355 RNW
+R$25 \$1 \$2 60000 RNW
+* device instance $31 r0 *1 365.7,-17.4 P
+M$31 \$12 \$19 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $32 r0 *1 345.1,-17.4 P
+M$32 y \$18 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $33 r0 *1 201.2,-143.885 N
+M$33 \$19 inn \$2 VSS N L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $35 r0 *1 324.5,-17.4 P
+M$35 \$19 \$19 VDD VDD P L=8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $36 r0 *1 176,-143.885 N
+M$36 \$18 inp \$1 VSS N L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $38 r0 *1 12.7,-22.215 P
+M$38 \$18 \$18 VDD VDD P L=8U W=800.01U AS=1318.535P AD=1318.535P PS=918.64U
++ PD=918.64U
+.ENDS ota_ea_cc
+
+* cell tg_mux
+* pin out
+* pin sel
+* pin VDD
+* pin a
+* pin b
+* pin VSS
+.SUBCKT tg_mux out sel VDD a b VSS
+* device instance $1 r0 *1 22.5,-17.4 P
+M$1 out \$6 b VDD P L=0.8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $2 r0 *1 21.6,-69.4 N
+M$2 b sel out VSS N L=0.8U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $3 r0 *1 9.1,-17.4 P
+M$3 out sel a VDD P L=0.8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $4 r0 *1 6.8,-69.4 N
+M$4 a \$6 out VSS N L=0.8U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $5 r0 *1 36.6,-65.7 N
+M$5 \$6 sel VSS VSS N L=0.8U W=2.5U AS=8.01P AD=8.01P PS=11.4U PD=11.4U
+* device instance $6 r0 *1 35.9,-9.65 P
+M$6 \$6 sel VDD VDD P L=0.8U W=4.5U AS=13.05P AD=13.05P PS=14.8U PD=14.8U
+.ENDS tg_mux
+
+* cell opamp2
+* pin out
+* pin VDD
+* pin pb
+* pin inn
+* pin inp
+* pin VSS
+.SUBCKT opamp2 out VDD pb inn inp VSS
+* device instance $1 r0 *1 87,-237.095 RPP
+R$1 \$2 \$1 9996 RPP
+* device instance $17 r0 *1 29.7,-83.47 P
+M$17 \$1 out \$1 \$1 P L=42U W=42U AS=94.5P AD=94.5P PS=72U PD=72U
+* device instance $19 r0 *1 214.3,-20.733 P
+M$19 out pb VDD VDD P L=4U W=159.99U AS=290.6485P AD=290.6485P PS=208.455U
++ PD=208.455U
+* device instance $25 r0 *1 8.4,-145.193 N
+M$25 out \$2 VSS VSS N L=4U W=256.005U AS=446.5865P AD=446.5865P PS=315.85U
++ PD=315.85U
+* device instance $34 r0 *1 266.9,-17.4 P
+M$34 \$13 pb VDD VDD P L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $36 r0 *1 173.1,-145.97 N
+M$36 \$2 \$7 VSS VSS N L=15U W=120U AS=231P AD=231P PS=165.4U PD=165.4U
+* device instance $40 r0 *1 89.5,-145.97 N
+M$40 \$7 \$7 VSS VSS N L=15U W=120U AS=231P AD=231P PS=165.4U PD=165.4U
+* device instance $44 r0 *1 115.5,-21.685 P
+M$44 \$2 inp \$13 VDD P L=10U W=199.99U AS=357.125P AD=357.125P PS=253.56U
++ PD=253.56U
+* device instance $51 r0 *1 13.7,-21.685 P
+M$51 \$7 inn \$13 VDD P L=10U W=199.99U AS=357.125P AD=357.125P PS=253.56U
++ PD=253.56U
+.ENDS opamp2
+
+* cell bandgap
+* pin vref
+* pin VDD
+* pin bias
+* pin VSS
+.SUBCKT bandgap vref VDD bias VSS
+* device instance $1 r0 *1 12.3,-159 dpdiffnwell
+D$1 \$3 VSS dpdiffnwell A=800P P=320U
+* device instance $5 r0 *1 29.3,-142 dpdiffnwell
+D$5 \$4 VSS dpdiffnwell A=100P P=40U
+* device instance $10 r0 *1 88.6,-139.3 RNW
+R$10 \$1 \$3 11400 RNW
+* device instance $13 r0 *1 143,-381.5 RNW
+R$13 \$1 vref 135000 RNW
+* device instance $22 r0 *1 261.6,-195.3 RNW
+R$22 \$4 vref 135000 RNW
+* device instance $31 r0 *1 47.6,-74.4 N
+M$31 VSS vref VSS VSS N L=40U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $33 r0 *1 7.4,-74.4 N
+M$33 VDD \$28 vref VSS N L=2U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $35 r0 *1 58.3,-17.4 P
+M$35 \$28 bias VDD VDD P L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $36 r0 *1 244,-73.3 N
+M$36 \$28 \$22 VSS VSS N L=2U W=17.8U AS=51.62P AD=51.62P PS=41.4U PD=41.4U
+* device instance $37 r0 *1 141.05,-72.525 N
+M$37 \$22 \$28 \$22 VSS N L=32.5U W=32.5U AS=73.125P AD=73.125P PS=57.75U
++ PD=57.75U
+* device instance $39 r0 *1 227,-74.4 N
+M$39 \$25 \$25 VSS VSS N L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $40 r0 *1 209,-74.4 N
+M$40 \$22 \$25 VSS VSS N L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $41 r0 *1 34.5,-17.4 P
+M$41 \$22 \$4 \$36 VDD P L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $43 r0 *1 10.7,-17.4 P
+M$43 \$25 \$1 \$36 VDD P L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $45 r0 *1 259.5,-66.4 N
+M$45 \$22 \$26 VSS VSS N L=1U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $46 r0 *1 275,-66.4 N
+M$46 \$26 vref VSS VSS N L=2U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $47 r0 *1 152.3,-8.7 P
+M$47 \$26 VSS VDD VDD P L=100U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $48 r0 *1 73.9,-13.025 P
+M$48 \$36 bias VDD VDD P L=2U W=11.25U AS=32.625P AD=32.625P PS=28.3U PD=28.3U
+* device instance $49 r0 *1 88.5,-12.4 P
+M$49 bias bias VDD VDD P L=2U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+.ENDS bandgap
+
+* cell ntc_win
+* pin VDD
+* pin temp
+* pin temp_cold
+* pin temp_hot
+* pin pb
+* pin nb
+* pin VSS
+.SUBCKT ntc_win VDD temp temp_cold temp_hot pb nb VSS
+* cell instance $1 r0 *1 417.45,-31.25
+X$1 temp nb \$1 VDD temp_hot VSS cmp_n
+* cell instance $7 r0 *1 413.95,-179.2
+X$7 \$6 temp_cold VDD pb \$4 temp VSS cmp_p
+* device instance $1 r0 *1 21.6,-17.4 N
+M$1 \$11 \$6 VSS VSS N L=0.8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $2 r0 *1 6.8,-17.4 N
+M$2 \$2 temp_hot VSS VSS N L=0.8U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $3 r0 *1 240.3,-71.818 RPP
+R$3 \$11 VSS 2170.14 RPP
+* device instance $9 r0 *1 341.7,-106.593 RPP
+R$9 \$11 \$4 34720.14 RPP
+* device instance $90 r0 *1 211.1,-164.078 RPP
+R$90 VDD \$4 164918.32 RPP
+* device instance $91 r0 *1 386.1,-76.123 RPP
+R$91 VSS \$2 4340.07 RPP
+* device instance $143 r0 *1 327.7,-381.045 RPP
+R$143 \$1 \$2 106331.4 RPP
+* device instance $184 r0 *1 150.3,-373.91 RPP
+R$184 VDD \$1 88688.74 RPP
+.ENDS ntc_win
+
+* cell charger_fsm
+* pin vin_gt_bat_a
+* pin uvlo_ok_a
+* pin temp_hot_a
+* pin temp_cold_a
+* pin chrg_n
+* pin chg_en,q2_on
+* pin sel_trk
+* pin stdby_n
+* pin ce_a
+* pin VDD
+* pin bat_low_a
+* pin bat_rech_a
+* pin clk
+* pin i_lt_c10_a
+* pin rst_n
+* pin GROUND
+.SUBCKT charger_fsm vin_gt_bat_a uvlo_ok_a temp_hot_a temp_cold_a chrg_n
++ chg_en|q2_on sel_trk stdby_n ce_a VDD bat_low_a bat_rech_a clk i_lt_c10_a
++ rst_n GROUND
+* cell instance $1 r0 *1 148.2,101.4
+X$1 VDD \$12 vin_gt_bat_a uvlo_ok_a GROUND AND200
+* cell instance $2 r0 *1 171.6,101.4
+X$2 VDD \$22 temp_cold_a temp_hot_a GROUND NOR200
+* cell instance $3 r0 *1 105.3,152.1
+X$3 \$23 chg_en|q2_on \$13 \$32 chrg_n VDD GROUND DFCL11
+* cell instance $4 r0 *1 152.1,202.8
+X$4 \$23 sel_trk \$13 \$61 \$I2545 VDD GROUND DFCL11
+* cell instance $5 r0 *1 191.1,152.1
+X$5 \$23 \$I2475 \$13 \$34 stdby_n VDD GROUND DFCL11
+* cell instance $6 r0 *1 362.7,101.4
+X$6 \$23 \$16 \$13 ce_a \$I2527 VDD GROUND DFCL11
+* cell instance $930 r0 *1 319.8,557.7
+X$930 VDD \$198 \$230 GROUND INVR00
+* cell instance $931 r0 *1 331.5,557.7
+X$931 VDD \$179 \$197 \$230 GROUND NND200
+* cell instance $935 r0 *1 518.7,557.7
+X$935 VDD \$201 \$172 \$279 \$155 GROUND NND300
+* cell instance $941 r0 *1 163.8,253.5
+X$941 \$70 \$32 \$64 VDD GROUND XNR200
+* cell instance $942 r0 *1 206.7,253.5
+X$942 VDD \$61 \$64 \$70 GROUND NOR200
+* cell instance $944 r0 *1 237.9,253.5
+X$944 VDD \$64 \$72 \$65 GROUND NND200
+* cell instance $945 r0 *1 253.5,253.5
+X$945 \$34 \$72 VDD \$65 \$70 GROUND ADNR00
+* cell instance $946 r0 *1 280.8,253.5
+X$946 VDD \$13 \$100 GROUND INVR00
+* cell instance $949 r0 *1 358.8,253.5
+X$949 VDD \$84 \$65 GROUND INVR00
+* cell instance $954 r0 *1 117,608.4
+X$954 rst_n \$23 \$117 \$288 \$I2540 VDD GROUND DFCL11
+* cell instance $960 r0 *1 464.1,608.4
+X$960 VDD \$277 \$289 \$208 \$179 GROUND NOR300
+* cell instance $961 r0 *1 487.5,608.4
+X$961 \$234 \$277 \$279 VDD GROUND XOR200
+* cell instance $965 r0 *1 132.6,507
+X$965 \$23 \$197 \$117 \$223 \$I2539 VDD GROUND DFCL11
+* cell instance $967 r0 *1 218.4,507
+X$967 \$23 \$230 \$117 \$212 \$I2541 VDD GROUND DFCL11
+* cell instance $968 r0 *1 304.2,507
+X$968 VDD \$197 \$208 \$230 \$155 \$226 GROUND NND400
+* cell instance $969 r0 *1 331.5,507
+X$969 \$23 \$155 \$117 \$216 \$180 VDD GROUND DFCL11
+* cell instance $970 r0 *1 417.3,507
+X$970 VDD \$199 \$216 \$179 \$226 GROUND ORND00
+* cell instance $972 r0 *1 444.6,507
+X$972 VDD \$217 \$219 \$179 GROUND NOR200
+* cell instance $973 r0 *1 460.2,507
+X$973 \$134 \$180 \$205 \$186 \$234 VDD GROUND OR4100
+* cell instance $974 r0 *1 499.2,507
+X$974 \$201 \$219 \$193 VDD GROUND XNR200
+* cell instance $975 r0 *1 542.1,507
+X$975 \$208 \$180 \$205 \$186 \$234 VDD GROUND NOR400
+* cell instance $976 r0 *1 573.3,507
+X$976 VDD \$134 \$172 \$155 \$193 GROUND AND300
+* cell instance $980 r0 *1 117,659.1
+X$980 rst_n \$288 \$117 rst_n \$I2538 VDD GROUND DFCL11
+* cell instance $985 r0 *1 456.3,659.1
+X$985 \$23 \$234 \$117 \$289 \$I2549 VDD GROUND DFCL11
+* cell instance $990 r0 *1 117,456.3
+X$990 \$23 \$223 \$117 i_lt_c10_a \$I2537 VDD GROUND DFCL11
+* cell instance $994 r0 *1 237.9,456.3
+X$994 VDD \$212 \$72 GROUND INVR00
+* cell instance $997 r0 *1 327.6,456.3
+X$997 \$132 \$208 VDD \$197 \$198 GROUND ADNR00
+* cell instance $999 r0 *1 386.1,456.3
+X$999 VDD \$199 \$180 GROUND INVR00
+* cell instance $1001 r0 *1 429,456.3
+X$1001 \$23 \$201 \$117 \$217 \$186 VDD GROUND DFCL11
+* cell instance $1002 r0 *1 514.8,456.3
+X$1002 VDD \$193 \$183 \$179 \$176 GROUND NOR300
+* cell instance $1003 r0 *1 538.2,456.3
+X$1003 \$23 \$172 \$117 \$183 \$205 VDD GROUND DFCL11
+* cell instance $1006 r0 *1 276.9,152.1
+X$1006 \$23 \$43 \$13 \$22 \$I2535 VDD GROUND DFCL11
+* cell instance $1008 r0 *1 370.5,152.1
+X$1008 \$23 \$35 \$13 \$12 \$I2528 VDD GROUND DFCL11
+* cell instance $1012 r0 *1 510.9,152.1
+X$1012 \$23 \$51 \$13 \$35 \$I2533 VDD GROUND DFCL11
+* cell instance $1017 r0 *1 117,354.9
+X$1017 \$23 \$140 \$117 bat_rech_a \$I2534 VDD GROUND DFCL11
+* cell instance $1022 r0 *1 230.1,354.9
+X$1022 \$23 \$164 \$117 \$140 \$144 VDD GROUND DFCL11
+* cell instance $1023 r0 *1 315.9,354.9
+X$1023 VDD \$132 \$72 \$118 \$103 GROUND ORND00
+* cell instance $1024 r0 *1 339.3,354.9
+X$1024 VDD \$144 \$135 \$118 \$104 \$153 GROUND OAI400
+* cell instance $1025 r0 *1 366.6,354.9
+X$1025 VDD \$164 \$134 \$145 \$179 \$153 GROUND OAI400
+* cell instance $1026 r0 *1 393.9,354.9
+X$1026 VDD \$135 \$105 \$102 \$57 GROUND NOR300
+* cell instance $1027 r0 *1 417.3,354.9
+X$1027 VDD \$65 \$145 \$103 GROUND NND200
+* cell instance $1028 r0 *1 432.9,354.9
+X$1028 VDD \$153 \$125 GROUND INVR00
+* cell instance $1030 r0 *1 475.8,354.9
+X$1030 \$23 \$120 \$13 \$105 \$I2531 VDD GROUND DFCL11
+* cell instance $1031 r0 *1 561.6,354.9
+X$1031 VDD \$135 \$120 \$96 GROUND NOR200
+* cell instance $1035 r0 *1 117,304.2
+X$1035 \$23 \$93 \$13 bat_low_a \$I2530 VDD GROUND DFCL11
+* cell instance $1040 r0 *1 253.5,304.2
+X$1040 \$23 \$104 \$13 \$93 \$102 VDD GROUND DFCL11
+* cell instance $1042 r0 *1 347.1,304.2
+X$1042 VDD \$103 \$57 GROUND INVR00
+* cell instance $1043 r0 *1 358.8,304.2
+X$1043 VDD \$70 \$105 \$84 GROUND NOR200
+* cell instance $1044 r0 *1 374.4,304.2
+X$1044 \$23 \$125 \$13 \$84 \$I2529 VDD GROUND DFCL11
+* cell instance $1048 r0 *1 510.9,304.2
+X$1048 \$96 \$13 \$57 \$23 VDD GROUND DFPR11
+* cell instance $1068 r0 *1 483.6,101.4
+X$1068 \$23 \$38 \$13 \$16 \$I2543 VDD GROUND DFCL11
+* cell instance $1077 r0 *1 253.5,405.6
+X$1077 VDD \$117 \$100 GROUND INVR00
+* cell instance $1079 r0 *1 327.6,405.6
+X$1079 VDD \$100 clk GROUND INVR00
+* cell instance $1085 r0 *1 522.6,405.6
+X$1085 \$176 \$134 VDD \$155 \$172 GROUND ADNR00
+* cell instance $1098 r0 *1 479.7,202.8
+X$1098 \$23 \$56 \$13 \$43 \$I2532 VDD GROUND DFCL11
+* cell instance $1099 r0 *1 565.5,202.8
+X$1099 VDD \$56 \$38 \$57 \$51 GROUND NND300
+.ENDS charger_fsm
+
+* cell IPPD00
+* pin VDD
+* pin PADIN
+* pin OUT1
+* pin GROUND
+.SUBCKT IPPD00 VDD PADIN OUT1 GROUND
+* device instance $1 r0 *1 198.3,247.85 N
+M$1 GROUND VDD \$4 GROUND N L=6.4U W=2U AS=8.76P AD=8.76P PS=12.4U PD=12.4U
+* device instance $2 r0 *1 196.9,174.85 N
+M$2 GROUND \$4 \$6 GROUND N L=0.8U W=2.2U AS=7.99P AD=13.455P PS=11.5U PD=12.3U
+* device instance $3 r0 *1 201.1,178.2 N
+M$3 OUT1 \$6 GROUND GROUND N L=0.8U W=8.9U AS=13.455P AD=25.81P PS=12.3U
++ PD=23.6U
+* device instance $4 r0 *1 203.6,117.45 P
+M$4 \$6 \$4 VDD VDD P L=0.8U W=4.1U AS=36.985P AD=11.89P PS=28.2U PD=14U
+* device instance $5 r0 *1 207.8,118.7 P
+M$5 OUT1 \$6 VDD VDD P L=0.8U W=24.8U AS=36.985P AD=71.92P PS=28.2U PD=55.4U
+* device instance $6 r0 *1 134.6,156.55 RNW
+R$6 PADIN \$4 322.222222222 RNW
+* device instance $7 r0 *1 143.45,216.039 dndiffpsub
+D$7 GROUND \$4 dndiffpsub A=1412.537785P P=258.043U
+* device instance $9 r0 *1 64.554,178.875 dnwellpsub
+D$9 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $10 r0 *1 173.15,123.25 dpdiffnwell
+D$10 \$4 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $11 r0 *1 173.15,184.25 dpdiffnwell
+D$11 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS IPPD00
+
+* cell OTPD02
+* pin VDD
+* pin PAD
+* pin IN1
+* pin GROUND
+.SUBCKT OTPD02 VDD PAD IN1 GROUND
+* device instance $1 r0 *1 161.7,210.6 N
+M$1 GROUND \$3 PAD GROUND N L=0.8U W=86U AS=301.95P AD=205.95P PS=191.85U
++ PD=124.05U
+* device instance $3 r0 *1 179.85,203.6 N
+M$3 GROUND IN1 \$3 GROUND N L=0.8U W=12U AS=34.8P AD=34.8P PS=29.8U PD=29.8U
+* device instance $4 r0 *1 176.8,157.75 P
+M$4 VDD IN1 \$3 VDD P L=0.8U W=35U AS=101.5P AD=101.5P PS=75.8U PD=75.8U
+* device instance $5 r0 *1 154.5,133.7 P
+M$5 PAD \$3 VDD VDD P L=0.8U W=271U AS=661.2P AD=486.5P PS=431.3U PD=309.5U
+* device instance $9 r0 *1 63.725,178.875 dnwellpsub
+D$9 GROUND PAD dnwellpsub A=17812.80125P P=529.474U
+.ENDS OTPD02
+
+* cell PVSS01
+* pin GROUND,PVSS01
+.SUBCKT PVSS01 GROUND|PVSS01
+* device instance $1 r0 *1 61.175,178.875 dnwellpsub
+D$1 GROUND|PVSS01 GROUND|PVSS01 dnwellpsub A=15025.429648P P=493.164U
+.ENDS PVSS01
+
+* cell PVDD01
+* pin PVDD01,VDD
+* pin GROUND
+.SUBCKT PVDD01 PVDD01|VDD GROUND
+* device instance $1 r0 *1 61.175,178.875 dnwellpsub
+D$1 GROUND PVDD01|VDD dnwellpsub A=15025.368637P P=492.952U
+.ENDS PVDD01
+
+* cell ASPAD00
+* pin VDD
+* pin PADIN
+* pin GROUND
+.SUBCKT ASPAD00 VDD PADIN GROUND
+* device instance $1 r0 *1 134.6,156.55 RNW
+R$1 PADIN \$4 322.222222222 RNW
+* device instance $2 r0 *1 143.45,216.039 dndiffpsub
+D$2 GROUND \$4 dndiffpsub A=1412.537785P P=258.043U
+* device instance $4 r0 *1 64.554,178.875 dnwellpsub
+D$4 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $5 r0 *1 173.15,123.25 dpdiffnwell
+D$5 \$4 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $6 r0 *1 173.15,184.25 dpdiffnwell
+D$6 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS ASPAD00
+
+* cell SPAD00
+* pin VDD
+* pin PADIN
+* pin OUT1
+* pin GROUND
+.SUBCKT SPAD00 VDD PADIN OUT1 GROUND
+* device instance $1 r0 *1 134.6,156.55 RNW
+R$1 PADIN OUT1 322.222222222 RNW
+* device instance $2 r0 *1 143.45,216.039 dndiffpsub
+D$2 GROUND OUT1 dndiffpsub A=1412.537785P P=258.043U
+* device instance $4 r0 *1 64.554,178.875 dnwellpsub
+D$4 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $5 r0 *1 173.15,123.25 dpdiffnwell
+D$5 OUT1 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $6 r0 *1 173.15,184.25 dpdiffnwell
+D$6 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS SPAD00
+
+* cell cmp_n
+* pin inp
+* pin nb
+* pin inn
+* pin VDD
+* pin out
+* pin VSS
+.SUBCKT cmp_n inp nb inn VDD out VSS
+* device instance $1 r0 *1 74.8,-68.4 N
+M$1 VDD out \$7 VSS N L=0.8U W=8U AS=23.2P AD=23.2P PS=21.8U PD=21.8U
+* device instance $2 r0 *1 22.7,-15.4 P
+M$2 VSS out \$26 VDD P L=0.8U W=16U AS=46.4P AD=46.4P PS=37.8U PD=37.8U
+* device instance $3 r0 *1 104.4,-66.4 N
+M$3 out \$10 \$7 VSS N L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $4 r0 *1 78.7,-11.4 P
+M$4 out \$10 \$26 VDD P L=0.8U W=8U AS=23.2P AD=23.2P PS=21.8U PD=21.8U
+* device instance $5 r0 *1 89.6,-66.4 N
+M$5 \$7 \$10 VSS VSS N L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $6 r0 *1 65.3,-11.4 P
+M$6 \$26 \$10 VDD VDD P L=0.8U W=8U AS=23.2P AD=23.2P PS=21.8U PD=21.8U
+* device instance $7 r0 *1 58.4,-74.4 N
+M$7 \$10 nb VSS VSS N L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $8 r0 *1 9.2,-17.4 P
+M$8 \$10 \$13 VDD VDD P L=1U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $9 r0 *1 51.3,-12.4 P
+M$9 \$13 \$12 VDD VDD P L=2U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $10 r0 *1 36.7,-12.4 P
+M$10 \$12 \$12 VDD VDD P L=2U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $11 r0 *1 40.4,-74.4 N
+M$11 \$4 nb VSS VSS N L=4U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $12 r0 *1 23.4,-74.4 N
+M$12 \$13 inn \$4 VSS N L=2U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $13 r0 *1 7.4,-74.4 N
+M$13 \$12 inp \$4 VSS N L=2U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+.ENDS cmp_n
+
+* cell cmp_p
+* pin o2
+* pin out
+* pin VDD
+* pin pb
+* pin inp
+* pin inn
+* pin VSS
+.SUBCKT cmp_p o2 out VDD pb inp inn VSS
+* device instance $1 r0 *1 53.8,-66.4 N
+M$1 out o2 VSS VSS N L=0.8U W=4U AS=11.6P AD=11.6P PS=13.8U PD=13.8U
+* device instance $2 r0 *1 85.9,-11.4 P
+M$2 out o2 VDD VDD P L=0.8U W=8U AS=23.2P AD=23.2P PS=21.8U PD=21.8U
+* device instance $3 r0 *1 6.9,-69.4 N
+M$3 o2 \$10 VSS VSS N L=1U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $4 r0 *1 34.5,-17.4 P
+M$4 o2 pb VDD VDD P L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+* device instance $6 r0 *1 38.4,-69.4 N
+M$6 \$10 \$5 VSS VSS N L=2U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $7 r0 *1 22.4,-69.4 N
+M$7 \$5 \$5 VSS VSS N L=2U W=10U AS=29P AD=29P PS=25.8U PD=25.8U
+* device instance $8 r0 *1 71.9,-17.4 P
+M$8 \$10 inn \$19 VDD P L=2U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $9 r0 *1 57.3,-17.4 P
+M$9 \$5 inp \$19 VDD P L=2U W=20U AS=58P AD=58P PS=45.8U PD=45.8U
+* device instance $10 r0 *1 10.7,-17.4 P
+M$10 \$19 pb VDD VDD P L=4U W=40U AS=90P AD=90P PS=69U PD=69U
+.ENDS cmp_p
+
+* cell DFPR11
+* pin Q
+* pin C
+* pin D
+* pin PRB
+* pin VDD
+* pin GROUND
+.SUBCKT DFPR11 Q C D PRB VDD GROUND
+* device instance $1 r0 *1 4.15,6.1 N
+M$1 GROUND C \$6 GROUND N L=0.8U W=2U AS=7.5P AD=4.12P PS=11.2U PD=6U
+* device instance $2 r0 *1 8.35,6.1 N
+M$2 \$8 \$6 GROUND GROUND N L=0.8U W=2U AS=4.12P AD=7.5P PS=6U PD=11.2U
+* device instance $3 r0 *1 75.85,6 N
+M$3 GROUND \$4 QB GROUND N L=0.8U W=2.4U AS=7.96P AD=4.58P PS=11.4U PD=6.2U
+* device instance $4 r0 *1 80.25,6 N
+M$4 Q QB GROUND GROUND N L=0.8U W=2.4U AS=4.58P AD=7.96P PS=6.2U PD=11.4U
+* device instance $5 r0 *1 42.35,5.9 N
+M$5 \$11 \$2 GROUND GROUND N L=0.8U W=2.2U AS=13.97P AD=4.43P PS=13.8U PD=6.2U
+* device instance $6 r0 *1 19.05,6.1 N
+M$6 \$2 \$6 D GROUND N L=0.8U W=2U AS=7.5P AD=4.38P PS=11.2U PD=6.2U
+* device instance $7 r0 *1 23.45,6.1 N
+M$7 \$10 \$8 \$2 GROUND N L=0.8U W=2U AS=4.38P AD=15.38P PS=6.2U PD=11.7U
+* device instance $8 r0 *1 46.75,6.1 N
+M$8 \$3 \$8 \$11 GROUND N L=0.8U W=2U AS=4.43P AD=4.38P PS=6.2U PD=6.2U
+* device instance $9 r0 *1 51.15,6.1 N
+M$9 \$16 \$6 \$3 GROUND N L=0.8U W=2U AS=4.38P AD=13.85P PS=6.2U PD=11.2U
+* device instance $10 r0 *1 58.15,6.1 N
+M$10 \$16 \$4 GROUND GROUND N L=0.8U W=2U AS=9.03P AD=13.85P PS=9.7U PD=11.2U
+* device instance $11 r0 *1 30.35,6 N
+M$11 \$14 \$11 \$10 GROUND N L=0.8U W=2.4U AS=15.38P AD=2.88P PS=11.7U PD=4.8U
+* device instance $12 r0 *1 33.55,6 N
+M$12 \$14 PRB GROUND GROUND N L=0.8U W=2.4U AS=13.97P AD=2.88P PS=13.8U PD=4.8U
+* device instance $13 r0 *1 62.55,6 N
+M$13 \$13 PRB GROUND GROUND N L=0.8U W=2.4U AS=9.03P AD=4.8P PS=9.7U PD=6.4U
+* device instance $14 r0 *1 67.35,6 N
+M$14 \$4 \$3 \$13 GROUND N L=0.8U W=2.4U AS=4.8P AD=7.96P PS=6.4U PD=11.4U
+* device instance $15 r0 *1 76.45,19.7 P
+M$15 VDD \$4 QB VDD P L=0.8U W=4.4U AS=12.76P AD=7.17P PS=14.6U PD=7.7U
+* device instance $16 r0 *1 80.45,19.75 P
+M$16 Q QB VDD VDD P L=0.8U W=4.5U AS=7.17P AD=13.05P PS=7.7U PD=14.8U
+* device instance $17 r0 *1 23.35,18.7 P
+M$17 \$10 \$6 \$2 VDD P L=0.8U W=3U AS=6.75P AD=5.555P PS=7.5U PD=6.7U
+* device instance $18 r0 *1 27.75,18.75 P
+M$18 VDD \$11 \$10 VDD P L=0.8U W=3.1U AS=5.555P AD=4.96P PS=6.7U PD=6.3U
+* device instance $19 r0 *1 31.75,18.75 P
+M$19 \$10 PRB VDD VDD P L=0.8U W=3.1U AS=4.96P AD=8.99P PS=6.3U PD=12U
+* device instance $20 r0 *1 19.05,19.2 P
+M$20 \$2 \$8 D VDD P L=0.8U W=4U AS=11.6P AD=6.75P PS=13.8U PD=7.5U
+* device instance $21 r0 *1 42.35,19.75 P
+M$21 \$11 \$2 VDD VDD P L=0.8U W=3U AS=8.7P AD=5.4P PS=11.8U PD=6.6U
+* device instance $22 r0 *1 46.75,19.75 P
+M$22 \$3 \$6 \$11 VDD P L=0.8U W=3U AS=5.4P AD=5.4P PS=6.6U PD=6.6U
+* device instance $23 r0 *1 51.15,19.75 P
+M$23 \$16 \$8 \$3 VDD P L=0.8U W=3U AS=5.4P AD=5.25P PS=6.6U PD=6.5U
+* device instance $24 r0 *1 55.45,19.75 P
+M$24 VDD \$4 \$16 VDD P L=0.8U W=3U AS=5.25P AD=8.7P PS=6.5U PD=11.8U
+* device instance $25 r0 *1 10.85,18.8 P
+M$25 \$8 \$6 VDD VDD P L=0.8U W=3.2U AS=5.2P AD=9.28P PS=6.5U PD=12.2U
+* device instance $26 r0 *1 6.85,18.85 P
+M$26 VDD C \$6 VDD P L=0.8U W=3.3U AS=9.57P AD=5.2P PS=12.4U PD=6.5U
+* device instance $27 r0 *1 64.35,19.3 P
+M$27 VDD PRB \$4 VDD P L=0.8U W=3.1U AS=8.99P AD=4.96P PS=12U PD=6.3U
+* device instance $28 r0 *1 68.35,19.3 P
+M$28 \$4 \$3 VDD VDD P L=0.8U W=3.1U AS=4.96P AD=8.99P PS=6.3U PD=12U
+.ENDS DFPR11
+
+* cell AND200
+* pin VDD
+* pin OUT1
+* pin IN2
+* pin IN1
+* pin GROUND
+.SUBCKT AND200 VDD OUT1 IN2 IN1 GROUND
+* device instance $1 r0 *1 4.65,5.6 N
+M$1 \$7 IN2 GROUND GROUND N L=0.8U W=2.4U AS=7.96P AD=2.16P PS=11.4U PD=4.2U
+* device instance $2 r0 *1 7.25,5.6 N
+M$2 \$6 IN1 \$7 GROUND N L=0.8U W=2.4U AS=2.16P AD=7.96P PS=4.2U PD=11.4U
+* device instance $3 r0 *1 16.8,4.4 N
+M$3 OUT1 \$6 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $4 r0 *1 14.85,19.55 P
+M$4 OUT1 \$6 VDD VDD P L=0.8U W=3U AS=4.935P AD=8.7P PS=6.3U PD=11.8U
+* device instance $5 r0 *1 6.85,19.6 P
+M$5 \$6 IN2 VDD VDD P L=0.8U W=3.1U AS=8.99P AD=4.96P PS=12U PD=6.3U
+* device instance $6 r0 *1 10.85,19.6 P
+M$6 VDD IN1 \$6 VDD P L=0.8U W=3.1U AS=4.96P AD=4.935P PS=6.3U PD=6.3U
+.ENDS AND200
+
+* cell OAI400
+* pin VDD
+* pin IN1
+* pin IN3
+* pin OUT1
+* pin IN4
+* pin IN2
+* pin GROUND
+.SUBCKT OAI400 VDD IN1 IN3 OUT1 IN4 IN2 GROUND
+* device instance $1 r0 *1 7.8,5.55 N
+M$1 OUT1 IN2 \$3 GROUND N L=0.8U W=2.9U AS=8.41P AD=9.135P PS=11.6U PD=9.5U
+* device instance $2 r0 *1 12.3,5.55 N
+M$2 \$3 IN1 OUT1 GROUND N L=0.8U W=2.9U AS=9.135P AD=6.815P PS=9.5U PD=7.6U
+* device instance $3 r0 *1 17.8,5.55 N
+M$3 GROUND IN3 \$3 GROUND N L=0.8U W=2.9U AS=6.815P AD=4.64P PS=7.6U PD=6.1U
+* device instance $4 r0 *1 21.8,5.55 N
+M$4 \$3 IN4 GROUND GROUND N L=0.8U W=2.9U AS=4.64P AD=8.41P PS=6.1U PD=11.6U
+* device instance $5 r0 *1 9.2,19 P
+M$5 \$10 IN2 OUT1 VDD P L=0.8U W=5.5U AS=17.31P AD=2.75P PS=17.4U PD=6.5U
+* device instance $6 r0 *1 11,19 P
+M$6 VDD IN1 \$10 VDD P L=0.8U W=5.5U AS=2.75P AD=26.725P PS=6.5U PD=14.85U
+* device instance $7 r0 *1 19.8,19 P
+M$7 \$9 IN3 VDD VDD P L=0.8U W=5.5U AS=26.725P AD=3.025P PS=14.85U PD=6.6U
+* device instance $8 r0 *1 21.7,19 P
+M$8 \$9 IN4 OUT1 VDD P L=0.8U W=5.5U AS=17.31P AD=3.025P PS=17.4U PD=6.6U
+.ENDS OAI400
+
+* cell NND400
+* pin VDD
+* pin IN3
+* pin IN4
+* pin IN2
+* pin IN1
+* pin OUT1
+* pin GROUND
+.SUBCKT NND400 VDD IN3 IN4 IN2 IN1 OUT1 GROUND
+* device instance $1 r0 *1 8,5.3 N
+M$1 \$10 IN4 GROUND GROUND N L=0.8U W=4U AS=11.6P AD=4.9P PS=13.8U PD=6.45U
+* device instance $2 r0 *1 11.25,5.3 N
+M$2 \$9 IN3 \$10 GROUND N L=0.8U W=4U AS=4.9P AD=7.5P PS=6.45U PD=7.75U
+* device instance $3 r0 *1 15.8,5.3 N
+M$3 \$8 IN2 \$9 GROUND N L=0.8U W=4U AS=7.5P AD=3P PS=7.75U PD=5.5U
+* device instance $4 r0 *1 18.1,5.3 N
+M$4 OUT1 IN1 \$8 GROUND N L=0.8U W=4U AS=3P AD=13.2P PS=5.5U PD=14.6U
+* device instance $5 r0 *1 6.15,18.45 P
+M$5 VDD IN4 OUT1 VDD P L=0.8U W=4.8U AS=13.92P AD=7.68P PS=15.4U PD=8U
+* device instance $6 r0 *1 10.15,18.45 P
+M$6 OUT1 IN3 VDD VDD P L=0.8U W=4.8U AS=7.68P AD=7.68P PS=8U PD=8U
+* device instance $7 r0 *1 14.15,18.45 P
+M$7 VDD IN2 OUT1 VDD P L=0.8U W=4.8U AS=7.68P AD=9.12P PS=8U PD=8.6U
+* device instance $8 r0 *1 18.75,18.45 P
+M$8 OUT1 IN1 VDD VDD P L=0.8U W=4.8U AS=9.12P AD=13.92P PS=8.6U PD=15.4U
+.ENDS NND400
+
+* cell XOR200
+* pin IN1
+* pin OUT1
+* pin IN2
+* pin VDD
+* pin GROUND
+.SUBCKT XOR200 IN1 OUT1 IN2 VDD GROUND
+* device instance $1 r0 *1 12.1,6 N
+M$1 \$3 \$6 \$2 GROUND N L=0.8U W=2U AS=7.76P AD=4.38P PS=11.4U PD=6.2U
+* device instance $2 r0 *1 16.5,6 N
+M$2 \$4 IN1 \$3 GROUND N L=0.8U W=2U AS=4.38P AD=7.76P PS=6.2U PD=11.4U
+* device instance $3 r0 *1 29.55,5.45 N
+M$3 OUT1 \$3 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $4 r0 *1 3.2,4.7 N
+M$4 \$6 IN1 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $5 r0 *1 37.35,4.4 N
+M$5 \$2 IN2 GROUND GROUND N L=0.8U W=2U AS=8.02P AD=10.1P PS=11.6U PD=13.2U
+* device instance $6 r0 *1 22.5,3.5 N
+M$6 \$4 \$2 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $7 r0 *1 22.75,21.65 P
+M$7 VDD \$2 \$4 VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $8 r0 *1 35.85,20.85 P
+M$8 VDD IN2 \$2 VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $9 r0 *1 12.15,19.85 P
+M$9 \$3 IN1 \$2 VDD P L=0.8U W=3U AS=8.7P AD=5.25P PS=11.8U PD=6.5U
+* device instance $10 r0 *1 16.45,19.85 P
+M$10 \$4 \$6 \$3 VDD P L=0.8U W=3U AS=5.25P AD=8.7P PS=6.5U PD=11.8U
+* device instance $11 r0 *1 4.05,19.6 P
+M$11 \$6 IN1 VDD VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $12 r0 *1 29.55,18.05 P
+M$12 OUT1 \$3 VDD VDD P L=0.8U W=3.1U AS=8.99P AD=8.99P PS=12U PD=12U
+.ENDS XOR200
+
+* cell NND300
+* pin VDD
+* pin IN3
+* pin IN2
+* pin OUT1
+* pin IN1
+* pin GROUND
+.SUBCKT NND300 VDD IN3 IN2 OUT1 IN1 GROUND
+* device instance $1 r0 *1 4.1,5.6 N
+M$1 \$8 IN3 GROUND GROUND N L=0.8U W=3U AS=8.85P AD=6P PS=11.9U PD=7U
+* device instance $2 r0 *1 8.9,5.6 N
+M$2 \$7 IN2 \$8 GROUND N L=0.8U W=3U AS=6P AD=2.625P PS=7U PD=4.75U
+* device instance $3 r0 *1 11.45,5.6 N
+M$3 OUT1 IN1 \$7 GROUND N L=0.8U W=3U AS=2.625P AD=8.85P PS=4.75U PD=11.9U
+* device instance $4 r0 *1 4.8,18.9 P
+M$4 VDD IN3 OUT1 VDD P L=0.8U W=3U AS=8.85P AD=4.875P PS=11.9U PD=6.25U
+* device instance $5 r0 *1 8.85,18.9 P
+M$5 OUT1 IN2 VDD VDD P L=0.8U W=3U AS=4.875P AD=4.8P PS=6.25U PD=6.2U
+* device instance $6 r0 *1 12.85,18.9 P
+M$6 VDD IN1 OUT1 VDD P L=0.8U W=3U AS=4.8P AD=8.7P PS=6.2U PD=11.8U
+.ENDS NND300
+
+* cell NOR200
+* pin VDD
+* pin OUT1
+* pin IN2
+* pin IN1
+* pin GROUND
+.SUBCKT NOR200 VDD OUT1 IN2 IN1 GROUND
+* device instance $1 r0 *1 4.25,5.05 N
+M$1 OUT1 IN1 GROUND GROUND N L=0.8U W=2.1U AS=7.81P AD=6.25P PS=11.4U PD=7.6U
+* device instance $2 r0 *1 8.65,5.05 N
+M$2 OUT1 IN2 GROUND GROUND N L=0.8U W=2.1U AS=9.37P AD=6.25P PS=12.6U PD=7.6U
+* device instance $3 r0 *1 5.35,18.75 P
+M$3 \$6 IN1 VDD VDD P L=0.8U W=5.3U AS=15.37P AD=4.9025P PS=16.4U PD=7.15U
+* device instance $4 r0 *1 8,18.75 P
+M$4 OUT1 IN2 \$6 VDD P L=0.8U W=5.3U AS=4.9025P AD=15.37P PS=7.15U PD=16.4U
+.ENDS NOR200
+
+* cell XNR200
+* pin IN1
+* pin OUT1
+* pin IN2
+* pin VDD
+* pin GROUND
+.SUBCKT XNR200 IN1 OUT1 IN2 VDD GROUND
+* device instance $1 r0 *1 12.1,6 N
+M$1 \$3 IN1 \$2 GROUND N L=0.8U W=2U AS=7.76P AD=4.38P PS=11.4U PD=6.2U
+* device instance $2 r0 *1 16.5,6 N
+M$2 \$4 \$6 \$3 GROUND N L=0.8U W=2U AS=4.38P AD=7.76P PS=6.2U PD=11.4U
+* device instance $3 r0 *1 29.55,5.45 N
+M$3 OUT1 \$3 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $4 r0 *1 3.2,4.7 N
+M$4 \$6 IN1 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $5 r0 *1 37.35,4.4 N
+M$5 \$2 IN2 GROUND GROUND N L=0.8U W=2U AS=8.02P AD=10.1P PS=11.6U PD=13.2U
+* device instance $6 r0 *1 22.5,3.5 N
+M$6 \$4 \$2 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $7 r0 *1 22.75,21.65 P
+M$7 VDD \$2 \$4 VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $8 r0 *1 35.85,20.85 P
+M$8 VDD IN2 \$2 VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $9 r0 *1 12.15,19.85 P
+M$9 \$3 \$6 \$2 VDD P L=0.8U W=3U AS=8.7P AD=5.25P PS=11.8U PD=6.5U
+* device instance $10 r0 *1 16.45,19.85 P
+M$10 \$4 IN1 \$3 VDD P L=0.8U W=3U AS=5.25P AD=8.7P PS=6.5U PD=11.8U
+* device instance $11 r0 *1 4.05,19.6 P
+M$11 \$6 IN1 VDD VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+* device instance $12 r0 *1 29.55,18 P
+M$12 OUT1 \$3 VDD VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+.ENDS XNR200
+
+* cell NOR300
+* pin VDD
+* pin IN3
+* pin OUT1
+* pin IN1
+* pin IN2
+* pin GROUND
+.SUBCKT NOR300 VDD IN3 OUT1 IN1 IN2 GROUND
+* device instance $1 r0 *1 6.2,4.4 N
+M$1 OUT1 IN1 GROUND GROUND N L=0.8U W=2.6U AS=7.54P AD=6.825P PS=11U PD=7.85U
+* device instance $2 r0 *1 10.85,4.4 N
+M$2 GROUND IN2 OUT1 GROUND N L=0.8U W=2.6U AS=6.825P AD=4.16P PS=7.85U PD=5.8U
+* device instance $3 r0 *1 14.85,4.4 N
+M$3 OUT1 IN3 GROUND GROUND N L=0.8U W=2.6U AS=4.16P AD=11.7P PS=5.8U PD=14.2U
+* device instance $4 r0 *1 6.75,19.75 P
+M$4 \$8 IN1 VDD VDD P L=0.8U W=8.5U AS=26.61P AD=8.5P PS=23.4U PD=10.5U
+* device instance $5 r0 *1 9.55,19.75 P
+M$5 \$7 IN2 \$8 VDD P L=0.8U W=8.5U AS=8.5P AD=16.575P PS=10.5U PD=12.4U
+* device instance $6 r0 *1 14.25,19.75 P
+M$6 OUT1 IN3 \$7 VDD P L=0.8U W=8.5U AS=16.575P AD=32.3P PS=12.4U PD=24.6U
+.ENDS NOR300
+
+* cell AND300
+* pin VDD
+* pin IN3
+* pin IN2
+* pin IN1
+* pin OUT1
+* pin GROUND
+.SUBCKT AND300 VDD IN3 IN2 IN1 OUT1 GROUND
+* device instance $1 r0 *1 4.1,5.6 N
+M$1 \$8 IN3 GROUND GROUND N L=0.8U W=3U AS=8.85P AD=6P PS=11.9U PD=7U
+* device instance $2 r0 *1 8.9,5.6 N
+M$2 \$9 IN2 \$8 GROUND N L=0.8U W=3U AS=6P AD=1.95P PS=7U PD=4.3U
+* device instance $3 r0 *1 11,5.6 N
+M$3 \$4 IN1 \$9 GROUND N L=0.8U W=3U AS=1.95P AD=10.2P PS=4.3U PD=12.8U
+* device instance $4 r0 *1 21,3.95 N
+M$4 OUT1 \$4 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $5 r0 *1 4.1,18.9 P
+M$5 VDD IN3 \$4 VDD P L=0.8U W=3U AS=8.85P AD=4.875P PS=11.9U PD=6.25U
+* device instance $6 r0 *1 8.15,18.9 P
+M$6 \$4 IN2 VDD VDD P L=0.8U W=3U AS=4.875P AD=4.8P PS=6.25U PD=6.2U
+* device instance $7 r0 *1 12.15,18.9 P
+M$7 VDD IN1 \$4 VDD P L=0.8U W=3U AS=4.8P AD=4.8P PS=6.2U PD=6.2U
+* device instance $8 r0 *1 16.15,18.9 P
+M$8 OUT1 \$4 VDD VDD P L=0.8U W=3U AS=4.8P AD=8.7P PS=6.2U PD=11.8U
+.ENDS AND300
+
+* cell OR4100
+* pin OUT1
+* pin IN2
+* pin IN3
+* pin IN4
+* pin IN1
+* pin VDD
+* pin GROUND
+.SUBCKT OR4100 OUT1 IN2 IN3 IN4 IN1 VDD GROUND
+* device instance $1 r0 *1 32.5,5.55 N
+M$1 OUT1 \$2 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $2 r0 *1 5.85,4.7 N
+M$2 GROUND IN1 \$2 GROUND N L=0.8U W=3.6U AS=12.72P AD=13.23P PS=14.6U PD=10.95U
+* device instance $3 r0 *1 14,4.7 N
+M$3 \$2 IN2 GROUND GROUND N L=0.8U W=3.6U AS=13.23P AD=7.71P PS=10.95U PD=8.05U
+* device instance $4 r0 *1 18.65,4.7 N
+M$4 GROUND IN3 \$2 GROUND N L=0.8U W=3.6U AS=7.71P AD=5.76P PS=8.05U PD=6.8U
+* device instance $5 r0 *1 22.65,4.7 N
+M$5 \$2 IN4 GROUND GROUND N L=0.8U W=3.6U AS=5.76P AD=12.72P PS=6.8U PD=14.6U
+* device instance $6 r0 *1 6.425,21.9 P
+M$6 \$9 IN1 VDD VDD P L=0.8U W=15.1U AS=40.0525P AD=29.48P PS=33.7U PD=19.85U
+* device instance $7 r0 *1 11.975,21.9 P
+M$7 \$10 IN2 \$9 VDD P L=0.8U W=15.1U AS=29.48P AD=32.04P PS=19.85U PD=20.25U
+* device instance $8 r0 *1 17.925,21.9 P
+M$8 \$11 IN3 \$10 VDD P L=0.8U W=15.1U AS=32.04P AD=24.04P PS=20.25U PD=19U
+* device instance $9 r0 *1 22.625,21.9 P
+M$9 \$2 IN4 \$11 VDD P L=0.8U W=15.1U AS=24.04P AD=44.5175P PS=19U PD=36U
+* device instance $10 r0 *1 32.5,18.5 P
+M$10 OUT1 \$2 VDD VDD P L=0.8U W=3U AS=8.7P AD=9.3P PS=11.8U PD=12.2U
+.ENDS OR4100
+
+* cell NOR400
+* pin OUT1
+* pin IN2
+* pin IN3
+* pin IN4
+* pin IN1
+* pin VDD
+* pin GROUND
+.SUBCKT NOR400 OUT1 IN2 IN3 IN4 IN1 VDD GROUND
+* device instance $1 r0 *1 5.85,4.7 N
+M$1 GROUND IN1 OUT1 GROUND N L=0.8U W=3.6U AS=12.72P AD=13.23P PS=14.6U
++ PD=10.95U
+* device instance $2 r0 *1 14,4.7 N
+M$2 OUT1 IN2 GROUND GROUND N L=0.8U W=3.6U AS=13.23P AD=7.71P PS=10.95U PD=8.05U
+* device instance $3 r0 *1 18.65,4.7 N
+M$3 GROUND IN3 OUT1 GROUND N L=0.8U W=3.6U AS=7.71P AD=5.76P PS=8.05U PD=6.8U
+* device instance $4 r0 *1 22.65,4.7 N
+M$4 OUT1 IN4 GROUND GROUND N L=0.8U W=3.6U AS=5.76P AD=12.72P PS=6.8U PD=14.6U
+* device instance $5 r0 *1 6.425,21.9 P
+M$5 \$8 IN1 VDD VDD P L=0.8U W=15.1U AS=40.0525P AD=29.48P PS=33.7U PD=19.85U
+* device instance $6 r0 *1 11.975,21.9 P
+M$6 \$9 IN2 \$8 VDD P L=0.8U W=15.1U AS=29.48P AD=32.04P PS=19.85U PD=20.25U
+* device instance $7 r0 *1 17.925,21.9 P
+M$7 \$10 IN3 \$9 VDD P L=0.8U W=15.1U AS=32.04P AD=24.04P PS=20.25U PD=19U
+* device instance $8 r0 *1 22.625,21.9 P
+M$8 OUT1 IN4 \$10 VDD P L=0.8U W=15.1U AS=24.04P AD=51.0175P PS=19U PD=38.1U
+.ENDS NOR400
+
+* cell DFCL11
+* pin CLR
+* pin Q
+* pin C
+* pin D
+* pin QB
+* pin VDD
+* pin GROUND
+.SUBCKT DFCL11 CLR Q C D QB VDD GROUND
+* device instance $1 r0 *1 30.35,5.8 N
+M$1 \$13 \$4 GROUND GROUND N L=0.8U W=2U AS=11.18P AD=15.28P PS=12.1U PD=11.7U
+* device instance $2 r0 *1 37.65,5.8 N
+M$2 \$16 CLR GROUND GROUND N L=0.8U W=2U AS=11.18P AD=3.2P PS=12.1U PD=5.2U
+* device instance $3 r0 *1 41.65,5.8 N
+M$3 \$4 \$3 \$16 GROUND N L=0.8U W=2U AS=3.2P AD=4.38P PS=5.2U PD=6.2U
+* device instance $4 r0 *1 57.45,5.8 N
+M$4 \$15 \$7 \$5 GROUND N L=0.8U W=2U AS=14.6P AD=4.6P PS=11.5U PD=6.6U
+* device instance $5 r0 *1 62.85,5.8 N
+M$5 \$15 CLR GROUND GROUND N L=0.8U W=2U AS=9.81P AD=4.6P PS=10.7U PD=6.6U
+* device instance $6 r0 *1 68.65,5.8 N
+M$6 \$7 \$6 GROUND GROUND N L=0.8U W=2U AS=9.81P AD=7.76P PS=10.7U PD=11.4U
+* device instance $7 r0 *1 19.05,6.1 N
+M$7 \$3 \$9 D GROUND N L=0.8U W=2U AS=7.5P AD=4.38P PS=11.2U PD=6.2U
+* device instance $8 r0 *1 23.45,6.1 N
+M$8 \$13 \$11 \$3 GROUND N L=0.8U W=2U AS=4.38P AD=15.28P PS=6.2U PD=11.7U
+* device instance $9 r0 *1 46.05,6.1 N
+M$9 \$6 \$11 \$4 GROUND N L=0.8U W=2U AS=4.38P AD=4.38P PS=6.2U PD=6.2U
+* device instance $10 r0 *1 50.45,6.1 N
+M$10 \$5 \$9 \$6 GROUND N L=0.8U W=2U AS=4.38P AD=14.6P PS=6.2U PD=11.5U
+* device instance $11 r0 *1 77.15,6 N
+M$11 GROUND \$7 QB GROUND N L=0.8U W=2.4U AS=7.96P AD=4.58P PS=11.4U PD=6.2U
+* device instance $12 r0 *1 81.55,6 N
+M$12 Q QB GROUND GROUND N L=0.8U W=2.4U AS=4.58P AD=7.96P PS=6.2U PD=11.4U
+* device instance $13 r0 *1 4.15,6.1 N
+M$13 GROUND C \$9 GROUND N L=0.8U W=2U AS=7.5P AD=4.12P PS=11.2U PD=6U
+* device instance $14 r0 *1 8.35,6.1 N
+M$14 \$11 \$9 GROUND GROUND N L=0.8U W=2U AS=4.12P AD=7.5P PS=6U PD=11.2U
+* device instance $15 r0 *1 77.75,19.7 P
+M$15 VDD \$7 QB VDD P L=0.8U W=4.4U AS=12.76P AD=7.205P PS=14.6U PD=7.8U
+* device instance $16 r0 *1 81.75,19.8 P
+M$16 Q QB VDD VDD P L=0.8U W=4.6U AS=7.205P AD=13.34P PS=7.8U PD=15U
+* device instance $17 r0 *1 37.65,19.75 P
+M$17 VDD CLR \$4 VDD P L=0.8U W=3U AS=8.7P AD=4.8P PS=11.8U PD=6.2U
+* device instance $18 r0 *1 41.65,19.75 P
+M$18 \$4 \$3 VDD VDD P L=0.8U W=3U AS=4.8P AD=5.4P PS=6.2U PD=6.6U
+* device instance $19 r0 *1 46.05,19.75 P
+M$19 \$6 \$9 \$4 VDD P L=0.8U W=3U AS=5.4P AD=5.4P PS=6.6U PD=6.6U
+* device instance $20 r0 *1 50.45,19.75 P
+M$20 \$5 \$11 \$6 VDD P L=0.8U W=3U AS=5.4P AD=5.25P PS=6.6U PD=6.5U
+* device instance $21 r0 *1 54.75,19.75 P
+M$21 VDD \$7 \$5 VDD P L=0.8U W=3U AS=5.25P AD=4.8P PS=6.5U PD=6.2U
+* device instance $22 r0 *1 58.75,19.75 P
+M$22 \$5 CLR VDD VDD P L=0.8U W=3U AS=4.8P AD=8.7P PS=6.2U PD=11.8U
+* device instance $23 r0 *1 6.85,18.7 P
+M$23 VDD C \$9 VDD P L=0.8U W=3U AS=8.7P AD=4.8P PS=11.8U PD=6.2U
+* device instance $24 r0 *1 10.85,18.7 P
+M$24 \$11 \$9 VDD VDD P L=0.8U W=3U AS=4.8P AD=8.7P PS=6.2U PD=11.8U
+* device instance $25 r0 *1 19.05,18.7 P
+M$25 \$3 \$11 D VDD P L=0.8U W=3U AS=8.7P AD=5.25P PS=11.8U PD=6.5U
+* device instance $26 r0 *1 23.35,18.7 P
+M$26 \$13 \$9 \$3 VDD P L=0.8U W=3U AS=5.25P AD=5.4P PS=6.5U PD=6.6U
+* device instance $27 r0 *1 27.75,18.7 P
+M$27 VDD \$4 \$13 VDD P L=0.8U W=3U AS=5.4P AD=8.7P PS=6.6U PD=11.8U
+* device instance $28 r0 *1 69.65,19.25 P
+M$28 \$7 \$6 VDD VDD P L=0.8U W=3U AS=8.7P AD=8.7P PS=11.8U PD=11.8U
+.ENDS DFCL11
+
+* cell ADNR00
+* pin OUT1
+* pin IN2
+* pin VDD
+* pin IN1
+* pin IN3
+* pin GROUND
+.SUBCKT ADNR00 OUT1 IN2 VDD IN1 IN3 GROUND
+* device instance $1 r0 *1 6.85,5.55 N
+M$1 \$8 IN2 GROUND GROUND N L=0.8U W=2.9U AS=8.41P AD=1.45P PS=11.6U PD=3.9U
+* device instance $2 r0 *1 8.65,5.55 N
+M$2 OUT1 IN1 \$8 GROUND N L=0.8U W=2.9U AS=1.45P AD=4.64P PS=3.9U PD=6.1U
+* device instance $3 r0 *1 12.65,5.55 N
+M$3 GROUND IN3 OUT1 GROUND N L=0.8U W=2.9U AS=4.64P AD=8.41P PS=6.1U PD=11.6U
+* device instance $4 r0 *1 6.85,21.25 P
+M$4 \$3 IN2 VDD VDD P L=0.8U W=5.8U AS=24.6P AD=9.28P PS=21.2U PD=9U
+* device instance $5 r0 *1 10.85,21.25 P
+M$5 VDD IN1 \$3 VDD P L=0.8U W=5.8U AS=9.28P AD=27.4P PS=9U PD=22U
+* device instance $6 r0 *1 20.05,18.25 P
+M$6 OUT1 IN3 \$3 VDD P L=0.8U W=5.8U AS=16.82P AD=16.82P PS=17.4U PD=17.4U
+.ENDS ADNR00
+
+* cell ORND00
+* pin VDD
+* pin IN1
+* pin OUT1
+* pin IN2
+* pin IN3
+* pin GROUND
+.SUBCKT ORND00 VDD IN1 OUT1 IN2 IN3 GROUND
+* device instance $1 r0 *1 10.35,5.1 N
+M$1 \$7 IN3 GROUND GROUND N L=0.8U W=2.7U AS=7.83P AD=5.22P PS=11.2U
++ PD=5.66666666667U
+* device instance $2 r0 *1 8.1,8.95 N
+M$2 OUT1 IN2 \$7 GROUND N L=0.8U W=2.7U AS=5.22P AD=8.76P PS=5.66666666667U
++ PD=11.9U
+* device instance $3 r0 *1 12.6,8.95 N
+M$3 OUT1 IN1 \$7 GROUND N L=0.8U W=2.7U AS=5.22P AD=8.235P PS=5.66666666667U
++ PD=11.5U
+* device instance $4 r0 *1 4.85,20.4 P
+M$4 OUT1 IN3 VDD VDD P L=0.8U W=4.1U AS=11.89P AD=7.79P PS=14U PD=7.9U
+* device instance $5 r0 *1 9.45,20.4 P
+M$5 \$8 IN2 OUT1 VDD P L=0.8U W=4.1U AS=7.79P AD=2.05P PS=7.9U PD=5.1U
+* device instance $6 r0 *1 11.25,20.4 P
+M$6 VDD IN1 \$8 VDD P L=0.8U W=4.1U AS=2.05P AD=11.89P PS=5.1U PD=14U
+.ENDS ORND00
+
+* cell NND200
+* pin VDD
+* pin OUT1
+* pin IN2
+* pin IN1
+* pin GROUND
+.SUBCKT NND200 VDD OUT1 IN2 IN1 GROUND
+* device instance $1 r0 *1 4.65,5.6 N
+M$1 \$6 IN2 GROUND GROUND N L=0.8U W=2.4U AS=7.96P AD=2.16P PS=11.4U PD=4.2U
+* device instance $2 r0 *1 7.25,5.6 N
+M$2 OUT1 IN1 \$6 GROUND N L=0.8U W=2.4U AS=2.16P AD=17.2P PS=4.2U PD=19.1U
+* device instance $3 r0 *1 6.85,19.6 P
+M$3 OUT1 IN2 VDD VDD P L=0.8U W=3.1U AS=8.99P AD=4.96P PS=12U PD=6.3U
+* device instance $4 r0 *1 10.85,19.6 P
+M$4 VDD IN1 OUT1 VDD P L=0.8U W=3.1U AS=4.96P AD=8.99P PS=6.3U PD=12U
+.ENDS NND200
+
+* cell INVR00
+* pin VDD
+* pin OUT1
+* pin IN1
+* pin GROUND
+.SUBCKT INVR00 VDD OUT1 IN1 GROUND
+* device instance $1 r0 *1 5.2,5.55 N
+M$1 OUT1 IN1 GROUND GROUND N L=0.8U W=2U AS=7.76P AD=7.76P PS=11.4U PD=11.4U
+* device instance $2 r0 *1 5.2,18.5 P
+M$2 OUT1 IN1 VDD VDD P L=0.8U W=3U AS=8.7P AD=9.3P PS=11.8U PD=12.2U
+.ENDS INVR00
